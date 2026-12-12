@@ -33,3 +33,7 @@ Exit codes are 0 for a pass, 1 for a validation failure and 2 for invocation, in
 Use only public specifications and synthetic fixtures. Keep customer files and credentials outside this repository.
 
 Explore [QuantumGenie](https://quantumgenie.ai/) and [CipherScan](https://quantumgenie.ai/#cipherscan).
+
+## License
+
+[MIT](LICENSE) © 2026 QuantumGenie.
